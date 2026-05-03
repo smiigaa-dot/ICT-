@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Дугуйлан | Ирээдүйн Технологчид</title>
+    <style>
+        /* Ерөнхий тохиргоо */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2d3436;
+            background-color: #f9f9f9;
+        }
+
+        /* Навигацийн цэс */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.2rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #0984e3;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2d3436;
+            margin-left: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            color: #0984e3;
+        }
+
+        /* Hero Section (Нүүрний гол хэсэг) */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* 3 Холбоос - Картнууд */
+        .services {
+            padding: 100px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            background-color: #f1f2f6;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.4s ease;
+            border-bottom: 5px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            border-bottom: 5px solid #0984e3;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #0984e3;
+        }
+
+        .card p {
+            color: #636e72;
+            margin-bottom: 20px;
+        }
+
+        .card-link {
+            text-decoration: none;
+            color: #0984e3;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        /* Хөл хэсэг */
+        footer {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        /* Энгийн анимэйшн */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Мобайл тохиргоо */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav { display: none; } /* Гар утсан дээр цэсийг нуух эсвэл өөрчлөх */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ICT Academy</div>
+        <nav>
+            <a href="#">Эхлэл</a>
+            <a href="#about">Бидний тухай</a>
+            <a href="#courses">Хөтөлбөрүүд</a>
+            <a href="#contact" style="background: #0984e3; color: white; padding: 10px 20px; border-radius: 5px;">Бүртгүүлэх</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Ирээдүйг Кодлоё</h1>
+        <p>Бид залуу хойч үедээ мэдээллийн технологийн суурь мэдлэгийг хамгийн сонирхолтой хэлбэрээр олгож байна.</p>
+    </section>
+
+    <section class="services" id="courses">
+        <div class="card">
+            <h3>Миний хийсэн тоглоом</h3>
+            <p>Вэб хөгжүүлэлт, Python болон Logic сэтгэлгээг анхан шатнаас нь эхлэн суралцаарай.</p>
+            <a href="https://scratch.mit.edu/projects/1315114740/fullscreen/" class="card-link">Илүү ихийг үзэх &rarr;</a>
+        </div>
+
+        <div class="card">
+            <h3>График Дизайн</h3>
+            <p>Adobe Photoshop болон Illustrator ашиглан дижитал урлагийн ертөнцөөр аялаарай.</p>
+            <a href="#" class="card-link">Илүү ихийг үзэх &rarr;</a>
+        </div>
+
+        <div class="card">
+            <h3>Data Science</h3>
+            <p>Өгөгдөлтэй ажиллах, шинжилгээ хийх болон хиймэл оюун ухааны анхны алхмууд.</p>
+            <a href="#" class="card-link">Илүү ихийг үзэх &rarr;</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ICT Дугуйлан. Улаанбаатар хот, Монгол улс.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #b2bec3;">Хөгжүүлсэн: ICT TEAM</p>
+    </footer>
+
+</body>
+</html>
